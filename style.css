@@ -1,0 +1,100 @@
+:root {
+    --primary: #121212;
+    --accent: #c5a059; /* Oro caldo per un tocco elegante */
+    --bg: #f9f7f2; /* Sfondo chiaro e caldo */
+    --text: #333;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; } /* Scrolling fluido per le ancore */
+body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+
+/* Navigation */
+header { padding: 25px 5%; background: #fff; position: sticky; top: 0; z-index: 1000; border-bottom: 1px solid #eee; }
+.nav-container { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: auto; }
+.logo { font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 700; }
+.logo span { color: var(--accent); }
+nav a { text-decoration: none; color: var(--primary); margin-left: 25px; font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: 1px; transition: color 0.3s; }
+nav a:hover { color: var(--accent); }
+.nav-btn { background: var(--primary); color: #fff !important; padding: 12px 24px; border-radius: 50px; transition: background 0.3s; }
+.nav-btn:hover { background: var(--accent); }
+
+/* Hero */
+.hero { height: 90vh; background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1500'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; color: #fff; text-align: center; }
+.hero-content h1 { font-family: 'Playfair Display', serif; font-size: clamp(2.5rem, 6vw, 4.5rem); margin: 20px 0; }
+.subtitle { letter-spacing: 5px; font-size: 12px; font-weight: 600; text-transform: uppercase; }
+.btn-main { display: inline-block; margin-top: 30px; padding: 15px 40px; background: var(--accent); color: white; text-decoration: none; border-radius: 5px; font-weight: bold; transition: background 0.3s; }
+.btn-main:hover { background: #a88147; }
+
+/* Ad Container */
+.ad-container { width: 100%; max-width: 1200px; margin: 40px auto; background: #eee; min-height: 100px; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 10px; }
+.ad-label { font-size: 10px; color: #aaa; text-transform: uppercase; margin-bottom: 5px; }
+
+/* Grid */
+.destinations { padding: 100px 5%; max-width: 1300px; margin: auto; }
+.section-title { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 4vw, 3.5rem); text-align: center; margin-bottom: 60px; color: var(--primary); }
+.travel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px; }
+.travel-card { background: #fff; border-radius: 20px; overflow: hidden; box-shadow: 0 15px 35px rgba(0,0,0,0.05); transition: transform 0.4s; cursor: pointer; }
+.travel-card:hover { transform: translateY(-10px); }
+.city-img { height: 350px; background-size: cover; background-position: center; }
+.city-info { padding: 30px; }
+.tag { color: var(--accent); font-weight: 700; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; }
+.city-info h3 { margin: 10px 0; font-family: 'Playfair Display', serif; font-size: 24px; color: var(--primary); }
+.city-info p { font-size: 15px; color: #555; }
+
+/* City Detail Sections */
+.city-detail-section { position: relative; padding: 80px 5%; margin-bottom: 60px; max-width: 1300px; margin-left: auto; margin-right: auto; }
+.city-intro-overlay {
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    margin-bottom: 40px;
+}
+.city-intro-overlay::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.4);
+    z-index: 1;
+}
+.city-intro-overlay > * { position: relative; z-index: 2; }
+.city-title { font-family: 'Playfair Display', serif; font-size: clamp(3rem, 7vw, 5rem); margin: 0; text-shadow: 2px 2px 5px rgba(0,0,0,0.7); }
+.city-slogan { font-size: clamp(1rem, 2.5vw, 1.5rem); margin-top: 10px; font-weight: 300; }
+
+.city-content { background: #fff; padding: 40px; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.08); }
+.content-title { font-family: 'Playfair Display', serif; font-size: 32px; margin-bottom: 25px; color: var(--primary); }
+.city-content p { margin-bottom: 20px; font-size: 16px; color: #444; }
+
+.info-card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-top: 30px; }
+.info-card { background: var(--bg); padding: 25px; border-radius: 10px; border: 1px solid #eee; }
+.info-card h4 { font-family: 'Playfair Display', serif; font-size: 20px; margin-bottom: 15px; color: var(--primary); }
+.info-card ul { list-style: none; padding-left: 0; }
+.info-card ul li { margin-bottom: 8px; font-size: 15px; color: #555; }
+.info-card ul li a { color: var(--accent); text-decoration: none; font-weight: 600; }
+.info-card ul li a:hover { text-decoration: underline; }
+
+.ad-container-inner { margin-top: 40px; padding: 25px; background: #f0f0f0; border: 1px dashed #ccc; border-radius: 10px; text-align: center; }
+.affiliate-btn { display: inline-block; margin-top: 20px; padding: 12px 25px; background: var(--accent); color: white; text-decoration: none; border-radius: 5px; font-weight: bold; transition: background 0.3s; }
+.affiliate-btn:hover { background: #a88147; }
+
+
+/* Matrix Effect for LONDON */
+.matrix-effect { position: relative; background: #000; overflow: hidden; color: #0F0; height: auto; padding-top: 0; padding-bottom: 0;}
+.matrix-effect canvas { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 0; }
+.matrix-effect .city-intro-overlay { height: 60vh; background: none; margin-bottom: 0; z-index: 1; }
+.matrix-effect .city-intro-overlay::before { background: none; } /* Rimuovi l'overlay scuro per l'effetto matrix */
+.matrix-effect .city-intro-overlay .city-title,
+.matrix-effect .city-intro-overlay .city-slogan { color: #0F0; text-shadow: 0 0 10px #0F0; }
+.matrix-effect .city-content { position: relative; z-index: 1; background: rgba(0,0,0,0.8); color: #0F0; border: 1px solid #0F0; box-shadow: 0 0 15px rgba(0,255,0,0.5); border-radius: 15px; margin-top: -100px;} /* Sovrapponi il contenuto alla sezione matrix */
+.matrix-effect .content-title, .matrix-effect .info-card h4 { color: #0F0; }
+.matrix-effect .info-card { background: rgba(0,255,0,0.1); border: 1px solid rgba(0,255,0,0.3); }
+.matrix-effect .info-card ul li { color: #0F0; }
